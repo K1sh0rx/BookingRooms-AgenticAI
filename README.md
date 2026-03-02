@@ -15,18 +15,18 @@ A complete demo project showing how to build an AI agent that interacts with an 
 ## Features
 
 ### MCP Server
-- ✅ Multiple bookings per room with time slots
-- ✅ Time conflict detection and prevention
-- ✅ User authorization for cancellations
-- ✅ Persistent JSON storage
-- ✅ 6 tools: check availability, book, cancel, list room bookings, list user bookings
+-  Multiple bookings per room with time slots
+-  Time conflict detection and prevention
+-  User authorization for cancellations
+-  Persistent JSON storage
+-  6 tools: check availability, book, cancel, list room bookings, list user bookings
 
 ### AI Agent
-- ✅ Natural language interface for booking operations
-- ✅ Uses Qwen 7B via Ollama (local LLM)
-- ✅ ReAct agent pattern for reasoning and tool use
-- ✅ Modern LangChain/LangGraph APIs (no deprecated functions)
-- ✅ Async support for better performance
+-  Natural language interface for booking operations
+-  Uses Qwen 7B via Ollama (local LLM)
+-  ReAct agent pattern for reasoning and tool use
+-  Modern LangChain/LangGraph APIs (no deprecated functions)
+-  Async support for better performance
 
 ## Prerequisites
 
@@ -91,23 +91,23 @@ python agent.py
 You should see:
 ```
 ============================================================
-🤖 Meeting Room Booking Agent
+ Meeting Room Booking Agent
 ============================================================
 
-📡 Connecting to MCP Server...
-🔧 Loading MCP Tools...
-✅ Loaded 6 tools from MCP Server
+ Connecting to MCP Server...
+ Loading MCP Tools...
+ Loaded 6 tools from MCP Server
 
 Available tools:
   - check_availability: Check whether a meeting room is available...
   - book_room: Book a meeting room for a specific user...
   ...
 
-🧠 Initializing Qwen 7B via Ollama...
-✅ Qwen 7B Ready
+ Initializing Qwen 7B via Ollama...
+ Qwen 7B Ready
 
-🔗 Creating ReAct Agent...
-✅ Agent Ready!
+ Creating ReAct Agent...
+ Agent Ready!
 ```
 
 ## Usage Examples
@@ -230,23 +230,23 @@ The agent is smart enough to convert natural language like "March 15, 2024 at 9a
 
 ### What Was Updated
 
-1. ✅ **Removed deprecated `MultiServerMCPClient`**
+1.  **Removed deprecated `MultiServerMCPClient`**
    - Created custom `MCPClient` class using `httpx`
    - Direct HTTP communication with MCP server
 
-2. ✅ **Updated LangChain tool creation**
+2.  **Updated LangChain tool creation**
    - Using `StructuredTool.from_function()` instead of old adapters
    - Proper async support with `coroutine` parameter
 
-3. ✅ **Modern LangGraph agent creation**
+3.  **Modern LangGraph agent creation**
    - Using `create_react_agent()` with `model` parameter (not `llm`)
    - Added `state_modifier` for system prompt
 
-4. ✅ **Better error handling**
+4.  **Better error handling**
    - Try-catch blocks for connection errors
    - Graceful degradation
 
-5. ✅ **Improved UX**
+5.  **Improved UX**
    - Better terminal output with emojis and formatting
    - Clear status messages
    - Example commands shown at startup
@@ -255,14 +255,14 @@ The agent is smart enough to convert natural language like "March 15, 2024 at 9a
 
 This is a **minimal demo** for learning purposes. In production, you would add:
 
-- 🔐 Authentication and authorization
-- 🔒 Input validation and sanitization
-- 📊 Better error handling and logging
-- 💾 Database instead of JSON file
-- 🧪 Unit tests and integration tests
-- 📝 API documentation
-- 🚀 Deployment configuration
-- ⚡ Caching and performance optimization
+-  Authentication and authorization
+-  Input validation and sanitization
+-  Better error handling and logging
+-  Database instead of JSON file
+-  Unit tests and integration tests
+-  API documentation
+-  Deployment configuration
+-  Caching and performance optimization
 
 ## Next Steps
 
